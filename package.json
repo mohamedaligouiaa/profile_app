@@ -1,0 +1,19 @@
+{
+  "name": "build-a-personal-profile-app",
+  "version": "1.0.0",
+  "description": "profile app",
+  "keywords": [
+    "profile"
+  ],
+  "license": "MIT",
+  "author": "mohamedali",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "node test index.test.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
